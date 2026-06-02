@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>贪吃蛇 | Snake Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🐍 贪吃蛇</h1>
+
+    <div class="game-area">
+      <div class="score-board">
+        <span>得分：<strong id="score">0</strong></span>
+        <span>最高分：<strong id="highScore">0</strong></span>
+      </div>
+
+      <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="overlay-content">
+          <h2 id="overlayTitle">贪吃蛇</h2>
+          <p id="overlayText">按 空格键 或点击开始游戏</p>
+          <button id="startBtn" class="btn">开始游戏</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <p>🎮 方向键 / WASD 控制方向 &nbsp;|&nbsp; 空格键 暂停</p>
+    </div>
+
+    <!-- 移动端虚拟方向键 -->
+    <div class="mobile-controls">
+      <button class="d-btn" data-dir="up">▲</button>
+      <div class="d-row">
+        <button class="d-btn" data-dir="left">◀</button>
+        <button class="d-btn" data-dir="down">▼</button>
+        <button class="d-btn" data-dir="right">▶</button>
+      </div>
+    </div>
+
+    <div class="speed-select">
+      <label>速度：</label>
+      <button class="speed-btn active" data-speed="120">简单</button>
+      <button class="speed-btn" data-speed="80">普通</button>
+      <button class="speed-btn" data-speed="50">困难</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
